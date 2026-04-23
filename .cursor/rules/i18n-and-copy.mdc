@@ -1,0 +1,15 @@
+---
+description: next-intl messages and locale-aware UI — follow I18N conventions
+globs:
+  - "messages/**/*.json"
+  - "app/**/*.tsx"
+  - "src/i18n/**/*.ts"
+alwaysApply: false
+---
+
+# i18n and copy
+
+- Follow [memory-bank/docs/I18N.md](../../memory-bank/docs/I18N.md) for locales, URL shape, and where content lives.
+- Do not add new user-visible English/Spanish strings inline in components when they should be translated — add keys to **both** `messages/en.json` and `messages/es.json` (or extend product localized fields in `lib/data/products.ts` as appropriate).
+- Internal navigation should use `@/src/i18n/navigation` `Link` where the project already does, so locale prefixes stay correct.
+- Routing edits must stay aligned with `src/i18n/routing.ts`.

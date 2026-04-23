@@ -1,0 +1,344 @@
+{
+  "meta": {
+    "siteName": "SOLE/ATLAS",
+    "tagline": "Zapatillas seleccionadas. Envío rápido. Sin sobreprecio.",
+    "home": {
+      "title": "SOLE/ATLAS — Zapatillas seleccionadas para el día a día",
+      "description": "Una edición corta de zapatillas modernas. Pares reales, precios justos, devoluciones de 30 días."
+    },
+    "shop": {
+      "title": "Tienda — SOLE/ATLAS",
+      "description": "Explora la colección completa: runners, clásicos de cancha y siluetas lifestyle."
+    },
+    "cart": {
+      "title": "Carrito — SOLE/ATLAS",
+      "description": "Tu bolsa (demo)."
+    },
+    "checkout": {
+      "title": "Pago — SOLE/ATLAS",
+      "description": "Pago seguro (demo)."
+    }
+  },
+  "nav": {
+    "shop": "Tienda",
+    "about": "Nosotros",
+    "cart": "Carrito",
+    "menu": "Menú",
+    "close": "Cerrar",
+    "skipToContent": "Saltar al contenido"
+  },
+  "locale": {
+    "label": "Idioma",
+    "en": "EN",
+    "es": "ES"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Nueva temporada",
+      "title": "Zapatillas que encajan con tu semana.",
+      "subtitle": "Una selección corta y cuidada — curada por corredores, coleccionistas y gente que camina mucho. Sin sobreprecio.",
+      "primaryCta": "Ver la colección",
+      "secondaryCta": "Ver par destacado",
+      "imageAlt": "Primer plano de una zapatilla blanca sobre suelo de cemento"
+    },
+    "trust": {
+      "shipping": {
+        "title": "Envío gratis desde $120",
+        "body": "Enviamos al siguiente día hábil desde nuestro almacén."
+      },
+      "returns": {
+        "title": "Devoluciones de 30 días",
+        "body": "Pares sin usar devueltos con reembolso completo."
+      },
+      "authenticity": {
+        "title": "Garantía de autenticidad",
+        "body": "Cada par se verifica antes de salir del almacén."
+      },
+      "support": {
+        "title": "Soporte humano",
+        "body": "Personas reales responden correos en un día."
+      }
+    },
+    "featured": {
+      "eyebrow": "Destacados",
+      "title": "La lista corta",
+      "subtitle": "Seis pares a los que volvemos — bajos, mid y high tops.",
+      "viewAll": "Ver todas las zapatillas"
+    },
+    "bestsellers": {
+      "eyebrow": "Más vendidos",
+      "title": "Lo que más sale",
+      "subtitle": "Pares reabastecidos varias veces por demanda."
+    },
+    "testimonials": {
+      "eyebrow": "Testimonios de muestra",
+      "title": "Reseñas de ejemplo",
+      "subtitle": "Texto de muestra para la entrega de UI — no son reseñas reales.",
+      "items": [
+        {
+          "quote": "Las tallas son precisas y llegaron en dos días. El par que elegí es el que uso a diario.",
+          "author": "Reseña de muestra, Cliente"
+        },
+        {
+          "quote": "Empaque impecable, fotos honestas del producto. Sin marketing raro — solo buenas zapatillas.",
+          "author": "Reseña de muestra, Cliente"
+        },
+        {
+          "quote": "Devolví un par que no me quedó bien. El proceso fue rápido y sin fricción.",
+          "author": "Reseña de muestra, Cliente"
+        }
+      ]
+    },
+    "faq": {
+      "eyebrow": "Preguntas",
+      "title": "Preguntas frecuentes",
+      "items": [
+        {
+          "q": "¿Cuánto tarda el envío?",
+          "a": "Los pedidos salen el siguiente día hábil y llegan en 2–5 días hábiles en EE. UU. continental."
+        },
+        {
+          "q": "¿Puedo devolver un par que ya me probé?",
+          "a": "Sí — pares probados en interior se devuelven dentro de 30 días. Pares usados afuera se evalúan caso por caso."
+        },
+        {
+          "q": "¿Cómo son las tallas?",
+          "a": "La mayoría de las siluetas son fieles a la talla. Consulta la guía de tallas para notas por marca."
+        },
+        {
+          "q": "¿Son originales?",
+          "a": "Cada par viene directamente de la marca o un distribuidor autorizado y se verifica antes de enviarlo."
+        }
+      ],
+      "cta": "Leer la FAQ completa"
+    },
+    "finalCta": {
+      "title": "¿Listo para elegir un par?",
+      "subtitle": "Colección corta, precios honestos, envío rápido.",
+      "cta": "Ver zapatillas"
+    }
+  },
+  "shop": {
+    "title": "Todas las zapatillas",
+    "subtitle": "Cada par que vendemos, con fotografía honesta y precios estables.",
+    "resultCount": "{count, plural, one {# zapatilla} other {# zapatillas}}",
+    "filterNotice": "Los filtros son una vista previa de UI en esta demo — no aplican."
+  },
+  "product": {
+    "backToShop": "Volver a la tienda",
+    "sizes": "Tallas",
+    "sizesNote": "La selección de talla es una vista previa en esta demo.",
+    "addToBag": "Añadir a la bolsa",
+    "addToBagDemo": "Añadir a la bolsa (solo demo)",
+    "shippingLine": "Envío gratis desde $120 · Devoluciones de 30 días",
+    "shippingLink": "Envíos y devoluciones",
+    "details": "Detalles",
+    "materials": "Materiales y cuidado",
+    "materialsBody": "Upper de cuero y textil, suela de goma. Limpia con un cepillo suave.",
+    "notFound": "Producto no encontrado.",
+    "relatedTitle": "También te puede gustar"
+  },
+  "cart": {
+    "title": "Tu bolsa",
+    "subtitle": "Carrito demo — los artículos son estáticos de muestra.",
+    "empty": "Tu bolsa está vacía en esta demo.",
+    "emptyCta": "Ver zapatillas",
+    "summary": "Resumen",
+    "subtotal": "Subtotal",
+    "shipping": "Envío",
+    "shippingFree": "Gratis",
+    "estimatedTotal": "Total estimado",
+    "checkout": "Continuar al pago",
+    "disclaimer": "Este es un mock de UI estático. No se realizará ningún pedido.",
+    "qty": "Cant.",
+    "size": "Talla",
+    "remove": "Quitar"
+  },
+  "checkout": {
+    "title": "Pago",
+    "subtitle": "Pago demo. Ningún formulario se envía, no se cobra nada.",
+    "contact": "Contacto",
+    "email": "Correo",
+    "shipping": "Dirección de envío",
+    "firstName": "Nombre",
+    "lastName": "Apellido",
+    "address": "Dirección",
+    "city": "Ciudad",
+    "postal": "Código postal",
+    "country": "País",
+    "payment": "Pago",
+    "paymentNote": "Los métodos de pago son de muestra — no se cobra nada.",
+    "cardNumber": "Número de tarjeta",
+    "expiry": "Caducidad",
+    "cvc": "CVC",
+    "order": "Resumen del pedido",
+    "placeOrder": "Realizar pedido (demo)",
+    "backToCart": "Volver al carrito",
+    "disclaimer": "Este pago es un mock de UI estático. Ningún dato se envía a ningún lado."
+  },
+  "footer": {
+    "shop": "Tienda",
+    "allSneakers": "Todas las zapatillas",
+    "bestsellers": "Más vendidas",
+    "newArrivals": "Nuevos ingresos",
+    "help": "Ayuda",
+    "shipping": "Envíos",
+    "returns": "Devoluciones",
+    "sizeGuide": "Guía de tallas",
+    "faq": "FAQ",
+    "legal": "Legal",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "about": "Nosotros",
+    "tagline": "Una tienda de zapatillas corta y cuidada. Hecha con atención.",
+    "rights": "Todos los derechos reservados.",
+    "paymentsLabel": "Métodos de pago aceptados"
+  },
+  "policy": {
+    "shipping": {
+      "title": "Envíos",
+      "updated": "Actualizado: abril 2026",
+      "sections": [
+        {
+          "heading": "Tiempo de procesamiento",
+          "body": "Los pedidos antes de las 2 pm salen el mismo día hábil. Los posteriores salen al siguiente día hábil."
+        },
+        {
+          "heading": "Ventanas de entrega",
+          "body": "En EE. UU. continental, el envío estándar llega en 2–5 días hábiles. Las opciones urgentes se muestran al pagar."
+        },
+        {
+          "heading": "Internacional",
+          "body": "Actualmente enviamos a Canadá y México con entrega rastreable en 5–10 días hábiles. Aranceles e impuestos pueden aplicar."
+        }
+      ]
+    },
+    "returns": {
+      "title": "Devoluciones y reembolsos",
+      "updated": "Actualizado: abril 2026",
+      "sections": [
+        {
+          "heading": "Ventana de 30 días",
+          "body": "Tienes 30 días desde la entrega para devolver pares sin usar con reembolso total al método de pago original."
+        },
+        {
+          "heading": "Cómo devolver",
+          "body": "Escribe a support@example.com con el número de pedido y responderemos con una etiqueta de devolución en un día hábil."
+        },
+        {
+          "heading": "Exclusiones",
+          "body": "Pares usados afuera, dañados o sin empaque original pueden recibir reembolso parcial a nuestro criterio."
+        }
+      ]
+    },
+    "privacy": {
+      "title": "Política de privacidad",
+      "updated": "Actualizado: abril 2026",
+      "sections": [
+        {
+          "heading": "Qué recopilamos",
+          "body": "Solo recopilamos lo necesario para procesar tu pedido — nombre, dirección, correo y datos de pago vía el procesador."
+        },
+        {
+          "heading": "Cómo la usamos",
+          "body": "Usamos tus datos para procesar pedidos, atención al cliente y (si optas) actualizaciones de productos. No vendemos datos personales."
+        },
+        {
+          "heading": "Tus derechos",
+          "body": "Puedes solicitar copia o eliminación de tus datos escribiendo a privacy@example.com."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Términos del servicio",
+      "updated": "Actualizado: abril 2026",
+      "sections": [
+        {
+          "heading": "Uso del sitio",
+          "body": "Al usar este sitio aceptas comprar con fines personales y no comerciales y cumplir las leyes aplicables."
+        },
+        {
+          "heading": "Precios y disponibilidad",
+          "body": "Los precios están en USD y pueden cambiar sin aviso. Podemos cancelar un pedido si hay errores de precio o disponibilidad."
+        },
+        {
+          "heading": "Responsabilidad",
+          "body": "En la medida permitida por la ley, nuestra responsabilidad por cualquier reclamo se limita al monto pagado por el producto."
+        }
+      ]
+    }
+  },
+  "faq": {
+    "title": "Preguntas frecuentes",
+    "subtitle": "Respuestas cortas a lo que más nos preguntan.",
+    "groups": [
+      {
+        "heading": "Envíos",
+        "items": [
+          {
+            "q": "¿Cuánto tarda el envío?",
+            "a": "Los pedidos salen al siguiente día hábil y llegan en 2–5 días hábiles en EE. UU. continental."
+          },
+          {
+            "q": "¿Envían fuera del país?",
+            "a": "Hoy enviamos a Canadá y México. Pronto expandimos a Europa."
+          }
+        ]
+      },
+      {
+        "heading": "Devoluciones",
+        "items": [
+          {
+            "q": "¿Cuál es la ventana de devolución?",
+            "a": "Tienes 30 días desde la entrega para devolver pares sin usar con reembolso total."
+          },
+          {
+            "q": "¿Pago el envío de devolución?",
+            "a": "No. Cubrimos el envío de la primera devolución por pedido."
+          }
+        ]
+      },
+      {
+        "heading": "Tallas",
+        "items": [
+          {
+            "q": "¿Son fieles a la talla?",
+            "a": "La mayoría sí. Los runners suelen quedar media talla pequeños — revisa la guía."
+          },
+          {
+            "q": "¿Puedo cambiar la talla?",
+            "a": "Sí. Inicia una devolución y haz un nuevo pedido — enviamos el cambio de inmediato."
+          }
+        ]
+      },
+      {
+        "heading": "Autenticidad",
+        "items": [
+          {
+            "q": "¿De dónde vienen los pares?",
+            "a": "Directamente de las marcas o distribuidores autorizados. Cada par se verifica antes de enviar."
+          }
+        ]
+      }
+    ]
+  },
+  "sizeGuide": {
+    "title": "Guía de tallas",
+    "subtitle": "Referencia genérica. Las notas por marca viven en cada página de producto.",
+    "intro": "Mide tu pie en centímetros al final del día cuando está más grande. Iguala el pie más largo a la tabla siguiente.",
+    "table": {
+      "us": "US",
+      "eu": "EU",
+      "uk": "UK",
+      "cm": "CM (largo del pie)"
+    },
+    "tips": {
+      "title": "Consejos de ajuste",
+      "items": [
+        "Si estás entre tallas, sube para runners y baja para clásicos de cancha.",
+        "Las siluetas de cuero suelen ceder media talla tras dos semanas de uso.",
+        "Usa el encordado original — está diseñado para el ajuste del modelo."
+      ]
+    }
+  }
+}

@@ -1,41 +1,71 @@
-# HTML Hello
+# SOLE/ATLAS — Sneaker shop (static UI/UX handoff)
 
-The most basic boilerplate for any 4Geeks Academy student, start your very first website from scratch.
+A static, dark-themed Next.js (App Router) + TypeScript + Tailwind sneaker storefront designed as a UI/UX handoff mock. No cart state, no checkout, no API routes — links only.
 
-> There is a video tutorial on [how to use this template to create your very first website here](https://youtu.be/dfbDCMu_p-0).
+## Stack
 
-## What to do next?
+- Next.js 15 (App Router)
+- TypeScript
+- Tailwind CSS
+- next-intl (i18n with `en`, `es`)
 
-Create an `index.html` file with the [basic HTML structure](http://4geeks.com/lesson/what-is-html-learn-html#page-structure) and see it live by running a web-server using the following command:
+## Getting started
 
 ```bash
-$ pip3 install flask && python3 server.py
+npm install
+npm run dev
 ```
 
-- You can create as many HTML files as you want.
-- You can also create CSS files and import them into your website using a `<link>` tag placed between the `<head></head>` tags, like this:
+Then open `http://localhost:3000` — you will be redirected to `/en`. Switch to Spanish via the `EN | ES` toggle in the header (or visit `/es`).
 
-```html
-<head>
-  ...
-  <link rel="stylesheet" type="text/css" href="styles.css">
-  ...
-</head>
+## Scripts
+
+- `npm run dev` — start the dev server
+- `npm run build` — production build
+- `npm run start` — start the production build locally
+- `npm run lint` — lint with `next lint`
+
+## Project structure
+
+```
+app/
+  [locale]/
+    layout.tsx              // root layout per locale (html, body, providers)
+    page.tsx                // landing (hero, trust, featured, bestsellers, reviews, FAQ)
+    shop/page.tsx           // product grid
+    product/[slug]/page.tsx // product detail
+    cart/page.tsx           // static cart mock
+    checkout/page.tsx       // static checkout mock (no submission)
+    shipping | returns | privacy | terms | faq | size-guide
+  globals.css               // design tokens + utility recipes
+components/
+  layout/ SiteHeader, SiteFooter, LocaleSwitcher, PolicyPage
+  product/ ProductCard
+lib/
+  data/products.ts          // static catalog with localized fields
+  data/types.ts
+  format.ts                 // price formatting
+messages/
+  en.json
+  es.json
+src/i18n/
+  routing.ts | navigation.ts | request.ts
+middleware.ts
+memory-bank/docs/
+  ARCHITECTURE.md | I18N.md | THEME.md | LANDING.md
 ```
 
-- If you want to use Tailwind CSS, add it optionally via the official Tailwind CSS v4 CDN inside the same `<head>`:
+Agent-oriented index (stack, conventions, links): see [AGENTS.md](./AGENTS.md).
 
-```html
-<head>
-  ...
-  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-  <link rel="stylesheet" type="text/css" href="styles.css">
-  ...
-</head>
-```
+## Shop “storage”
 
-### Contributors
+There is no database or CMS. All catalog content lives in `lib/data/products.ts`, with localized fields for `name`, `description`, `colorway`, and image `alt` text. UI strings live in `messages/<locale>.json`. Everything is compiled into the bundle at build time.
 
-This template was built as part of the [Full Stack Developer course](https://4geeksacademy.com/us/coding-bootcamps/part-time-full-stack-developer) at [4Geeks Academy Coding Bootcamp](https://4geeksacademy.com/us/coding-bootcamp) by [Alejandro Sanchez](https://twitter.com/alesanchezr) and [many other contributors](https://github.com/4GeeksAcademy/html-hello/graphs/contributors).
+## Docs
 
-You can find other templates and resources like this at the [school's GitHub page](https://github.com/4geeksacademy/).
+Canonical docs live under `memory-bank/docs/`. Full index: [memory-bank/README.md](./memory-bank/README.md).
+
+- [memory-bank/docs/I18N.md](./memory-bank/docs/I18N.md) — i18n setup, locales, URL shape, content strategy
+- [memory-bank/docs/THEME.md](./memory-bank/docs/THEME.md) — design tokens and theme conventions
+- [memory-bank/docs/LANDING.md](./memory-bank/docs/LANDING.md) — conversion checklist for the landing page
+- [memory-bank/docs/ARCHITECTURE.md](./memory-bank/docs/ARCHITECTURE.md) — system layout and request flow

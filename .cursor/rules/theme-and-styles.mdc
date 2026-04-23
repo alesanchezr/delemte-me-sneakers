@@ -1,0 +1,15 @@
+---
+description: Theme tokens and Tailwind — read THEME before changing styles or config
+globs:
+  - "**/*.tsx"
+  - "**/*.css"
+  - "tailwind.config.ts"
+alwaysApply: false
+---
+
+# Theme and styles
+
+- Read [memory-bank/docs/THEME.md](../../memory-bank/docs/THEME.md) before changing colors, typography, spacing recipes, or layout chrome.
+- Prefer semantic utilities backed by tokens in `app/globals.css` and mappings in `tailwind.config.ts`.
+- Add new **tokens** on `:root` (and extend Tailwind) instead of hardcoding values in JSX.
+- Applies when editing `.tsx`, `.css`, or `tailwind.config.ts`.
