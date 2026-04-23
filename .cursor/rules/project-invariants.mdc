@@ -1,0 +1,13 @@
+---
+description: SOLE/ATLAS core constraints — locale routes, copy locations, theme, build
+alwaysApply: true
+---
+
+# Project invariants
+
+- **Scope:** Static UI handoff — no cart/checkout persistence, no shop API routes unless the product direction changes.
+- **Routes:** User-facing pages live under `app/[locale]/`. Do not introduce top-level routes that bypass the locale segment.
+- **Copy:** UI strings belong in `messages/<locale>.json`. Product-facing text on catalog items uses the localized-field pattern in `lib/data/products.ts` per [memory-bank/docs/I18N.md](../../memory-bank/docs/I18N.md).
+- **Theme:** Dark-first; no arbitrary hex in components — use tokens from [memory-bank/docs/THEME.md](../../memory-bank/docs/THEME.md) via CSS variables / Tailwind.
+- **Catalog:** Source of truth is `lib/data/products.ts` and `lib/data/types.ts`.
+- **Quality:** After substantive code edits, run `npm run build` and fix failures before finishing.

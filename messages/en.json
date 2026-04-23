@@ -1,0 +1,344 @@
+{
+  "meta": {
+    "siteName": "SOLE/ATLAS",
+    "tagline": "Curated sneakers. Shipped fast. No hype tax.",
+    "home": {
+      "title": "SOLE/ATLAS — Curated Sneakers for Everyday Wear",
+      "description": "Discover a tight edit of modern sneakers. Real pairs, fair prices, easy 30-day returns."
+    },
+    "shop": {
+      "title": "Shop Sneakers — SOLE/ATLAS",
+      "description": "Browse the full collection of runners, court classics, and lifestyle silhouettes."
+    },
+    "cart": {
+      "title": "Cart — SOLE/ATLAS",
+      "description": "Your bag (demo)."
+    },
+    "checkout": {
+      "title": "Checkout — SOLE/ATLAS",
+      "description": "Secure checkout (demo)."
+    }
+  },
+  "nav": {
+    "shop": "Shop",
+    "about": "About",
+    "cart": "Cart",
+    "menu": "Menu",
+    "close": "Close",
+    "skipToContent": "Skip to content"
+  },
+  "locale": {
+    "label": "Language",
+    "en": "EN",
+    "es": "ES"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "New season",
+      "title": "Sneakers that actually fit your week.",
+      "subtitle": "A tight, considered lineup — curated by runners, collectors, and people who walk a lot. No hype tax.",
+      "primaryCta": "Shop the collection",
+      "secondaryCta": "View featured pair",
+      "imageAlt": "Close-up of a white sneaker on a concrete floor"
+    },
+    "trust": {
+      "shipping": {
+        "title": "Free shipping over $120",
+        "body": "Ships next business day from our warehouse."
+      },
+      "returns": {
+        "title": "Easy 30-day returns",
+        "body": "Unworn pairs returned for a full refund."
+      },
+      "authenticity": {
+        "title": "Authenticity promise",
+        "body": "Every pair is verified before it leaves the warehouse."
+      },
+      "support": {
+        "title": "Human support",
+        "body": "Real humans answer emails within a day."
+      }
+    },
+    "featured": {
+      "eyebrow": "Featured",
+      "title": "The shortlist",
+      "subtitle": "Six pairs we reach for most — low, mid, and high tops.",
+      "viewAll": "View all sneakers"
+    },
+    "bestsellers": {
+      "eyebrow": "Bestsellers",
+      "title": "What's walking out the door",
+      "subtitle": "Pairs restocked repeatedly by request."
+    },
+    "testimonials": {
+      "eyebrow": "Demo testimonials",
+      "title": "Placeholder reviews",
+      "subtitle": "Sample copy for UI handoff — not real customer reviews.",
+      "items": [
+        {
+          "quote": "Sizing felt accurate and they arrived in two days. The pair I picked is the one I wear every day.",
+          "author": "Sample Reviewer, Customer"
+        },
+        {
+          "quote": "Clean packaging, honest product photos. No weird marketing — just good sneakers.",
+          "author": "Sample Reviewer, Customer"
+        },
+        {
+          "quote": "Returned one pair that didn't fit right. The process was refund-first and painless.",
+          "author": "Sample Reviewer, Customer"
+        }
+      ]
+    },
+    "faq": {
+      "eyebrow": "Questions",
+      "title": "Frequently asked",
+      "items": [
+        {
+          "q": "How long does shipping take?",
+          "a": "Orders ship the next business day and arrive within 2–5 business days in the contiguous US."
+        },
+        {
+          "q": "Can I return a pair that's been tried on?",
+          "a": "Yes — pairs tried on indoors are returnable within 30 days. Pairs worn outside are evaluated case by case."
+        },
+        {
+          "q": "How do your sizes run?",
+          "a": "Most silhouettes run true to size. See our size guide for brand-specific notes."
+        },
+        {
+          "q": "Are these authentic?",
+          "a": "Every pair is sourced directly from the brand or an authorized distributor and verified before shipping."
+        }
+      ],
+      "cta": "Read the full FAQ"
+    },
+    "finalCta": {
+      "title": "Ready to pick a pair?",
+      "subtitle": "Short collection, honest pricing, fast shipping.",
+      "cta": "Shop sneakers"
+    }
+  },
+  "shop": {
+    "title": "Shop all sneakers",
+    "subtitle": "Every pair we stock, shown with honest photography and stable prices.",
+    "resultCount": "{count, plural, one {# sneaker} other {# sneakers}}",
+    "filterNotice": "Filters are a UI preview in this demo — they do not apply."
+  },
+  "product": {
+    "backToShop": "Back to shop",
+    "sizes": "Sizes",
+    "sizesNote": "Size selection is a visual preview in this demo.",
+    "addToBag": "Add to bag",
+    "addToBagDemo": "Add to bag (demo only)",
+    "shippingLine": "Free shipping over $120 · 30-day returns",
+    "shippingLink": "Shipping & returns",
+    "details": "Details",
+    "materials": "Materials & care",
+    "materialsBody": "Leather and textile upper, rubber outsole. Wipe clean with a soft brush.",
+    "notFound": "Product not found.",
+    "relatedTitle": "You might also like"
+  },
+  "cart": {
+    "title": "Your bag",
+    "subtitle": "Demo cart — items shown are static placeholders.",
+    "empty": "Your bag is empty in this demo.",
+    "emptyCta": "Browse sneakers",
+    "summary": "Summary",
+    "subtotal": "Subtotal",
+    "shipping": "Shipping",
+    "shippingFree": "Free",
+    "estimatedTotal": "Estimated total",
+    "checkout": "Continue to checkout",
+    "disclaimer": "This is a static UI mock. No order will be placed.",
+    "qty": "Qty",
+    "size": "Size",
+    "remove": "Remove"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "subtitle": "Demo checkout. No form submits, no payment is taken.",
+    "contact": "Contact",
+    "email": "Email",
+    "shipping": "Shipping address",
+    "firstName": "First name",
+    "lastName": "Last name",
+    "address": "Address",
+    "city": "City",
+    "postal": "Postal code",
+    "country": "Country",
+    "payment": "Payment",
+    "paymentNote": "Payment methods are placeholders — nothing is charged.",
+    "cardNumber": "Card number",
+    "expiry": "Expiry",
+    "cvc": "CVC",
+    "order": "Order summary",
+    "placeOrder": "Place order (demo)",
+    "backToCart": "Back to cart",
+    "disclaimer": "This checkout is a static UI mock. No data is submitted anywhere."
+  },
+  "footer": {
+    "shop": "Shop",
+    "allSneakers": "All sneakers",
+    "bestsellers": "Bestsellers",
+    "newArrivals": "New arrivals",
+    "help": "Help",
+    "shipping": "Shipping",
+    "returns": "Returns",
+    "sizeGuide": "Size guide",
+    "faq": "FAQ",
+    "legal": "Legal",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "about": "About",
+    "tagline": "A tight, considered sneaker shop. Built with care.",
+    "rights": "All rights reserved.",
+    "paymentsLabel": "Accepted payment methods"
+  },
+  "policy": {
+    "shipping": {
+      "title": "Shipping",
+      "updated": "Last updated: April 2026",
+      "sections": [
+        {
+          "heading": "Processing time",
+          "body": "Orders placed before 2pm ship the same business day. Orders placed later ship the next business day."
+        },
+        {
+          "heading": "Delivery windows",
+          "body": "Within the contiguous US, standard shipping arrives in 2–5 business days. Expedited options are shown at checkout."
+        },
+        {
+          "heading": "International",
+          "body": "We currently ship to Canada and Mexico with tracked delivery in 5–10 business days. Duties and taxes may apply at delivery."
+        }
+      ]
+    },
+    "returns": {
+      "title": "Returns & refunds",
+      "updated": "Last updated: April 2026",
+      "sections": [
+        {
+          "heading": "30-day window",
+          "body": "You have 30 days from the delivery date to return unworn pairs for a full refund to the original payment method."
+        },
+        {
+          "heading": "How to return",
+          "body": "Email support@example.com with your order number and we will reply with a prepaid return label within one business day."
+        },
+        {
+          "heading": "Exclusions",
+          "body": "Pairs worn outside, damaged, or missing original packaging may receive a partial refund at our discretion."
+        }
+      ]
+    },
+    "privacy": {
+      "title": "Privacy policy",
+      "updated": "Last updated: April 2026",
+      "sections": [
+        {
+          "heading": "What we collect",
+          "body": "We collect only the information needed to fulfill your order — name, address, email, and payment details handled by our processor."
+        },
+        {
+          "heading": "How we use it",
+          "body": "Your data is used to process orders, provide customer support, and (if you opt in) send occasional product updates. We do not sell personal data."
+        },
+        {
+          "heading": "Your rights",
+          "body": "You can request a copy or deletion of your data at any time by emailing privacy@example.com."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Terms of service",
+      "updated": "Last updated: April 2026",
+      "sections": [
+        {
+          "heading": "Use of the site",
+          "body": "By using this site, you agree to shop for personal, non-commercial purposes and to follow applicable laws."
+        },
+        {
+          "heading": "Pricing and availability",
+          "body": "Prices are listed in USD and may change without notice. We reserve the right to cancel any order if pricing or availability is incorrect."
+        },
+        {
+          "heading": "Liability",
+          "body": "To the fullest extent permitted by law, our liability for any claim is limited to the amount paid for the product in question."
+        }
+      ]
+    }
+  },
+  "faq": {
+    "title": "Frequently asked questions",
+    "subtitle": "Short answers to the most common questions we get.",
+    "groups": [
+      {
+        "heading": "Shipping",
+        "items": [
+          {
+            "q": "How long does shipping take?",
+            "a": "Orders ship the next business day and arrive within 2–5 business days in the contiguous US."
+          },
+          {
+            "q": "Do you ship internationally?",
+            "a": "We ship to Canada and Mexico today. Expanding to Europe next season."
+          }
+        ]
+      },
+      {
+        "heading": "Returns",
+        "items": [
+          {
+            "q": "What is the return window?",
+            "a": "You have 30 days from delivery to return unworn pairs for a full refund."
+          },
+          {
+            "q": "Do I pay for return shipping?",
+            "a": "No. We cover return shipping for the first return on each order."
+          }
+        ]
+      },
+      {
+        "heading": "Sizing",
+        "items": [
+          {
+            "q": "Do your sneakers run true to size?",
+            "a": "Most silhouettes run true. Runners often fit a half size small — see our size guide for specifics."
+          },
+          {
+            "q": "Can I exchange for a different size?",
+            "a": "Yes. Start a return and place a new order — we'll ship the exchange immediately."
+          }
+        ]
+      },
+      {
+        "heading": "Authenticity",
+        "items": [
+          {
+            "q": "Where do you source your pairs?",
+            "a": "Directly from the brands or authorized distributors. Every pair is verified before shipping."
+          }
+        ]
+      }
+    ]
+  },
+  "sizeGuide": {
+    "title": "Size guide",
+    "subtitle": "Generic sneaker sizing reference. Brand-specific notes live on each product page.",
+    "intro": "Measure your foot in centimeters at the end of the day when it is largest. Match the longer foot to the chart below.",
+    "table": {
+      "us": "US",
+      "eu": "EU",
+      "uk": "UK",
+      "cm": "CM (foot length)"
+    },
+    "tips": {
+      "title": "Fit tips",
+      "items": [
+        "If you are between sizes, size up for runners and size down for court classics.",
+        "Leather silhouettes typically stretch about half a size after two weeks of wear.",
+        "Use the original lacing — it is designed for the shoe's fit profile."
+      ]
+    }
+  }
+}
